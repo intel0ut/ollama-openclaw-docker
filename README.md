@@ -4,7 +4,7 @@
 ```bash
 git clone <repo_url>
 ```
-- Edit the `Dockerfile` and change the LLM model for Ollama on line 53. You can add additional lines to download extra models if you want.
+- Edit the `Dockerfile` and change the LLM model for Ollama on [line 52](https://github.com/intel0ut/ollama-openclaw-docker/blob/1575859fa0ecbfb4c6a132dae9ebef15124131fc/Dockerfile#L52). You can add additional lines to download extra models if you want.
 - Edit the `openclaw.json` and edit the default model. Replace `glm-4.7-flash:latest` and `glm-4.7-flash` with your model name
 - Copy `env.example` to `.env` on the same folder as `Dockerfile`, and set these variables:
 
@@ -26,3 +26,4 @@ docker run -d --name ollama-openclaw-v0.1 --gpus all --mount type=bind,src=<your
 - Run `openclaw devices approve <device id>` to approve the connection.
 
 Your Openclaw should be set now. Reload the Dashboard page or click <http://127.0.0.1:18789/>
+
